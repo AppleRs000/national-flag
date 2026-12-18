@@ -45,6 +45,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 .miss{display:flex;gap:10px;align-items:center;border-top:1px solid var(--bd);padding:8px 0}
 .miss span:first-child{font-size:2rem;font-family:"Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif}
 .miss small{color:var(--sub);display:block}
+.quit{background:transparent;border:2px solid var(--bd);border-radius:10px;padding:2px 12px;font-size:.9rem;color:var(--sub);margin-bottom:8px}
 .hide{display:none}
 .note{font-size:.8rem;color:var(--sub);text-align:center}
 </style>
@@ -58,6 +59,7 @@ button{font:inherit;color:inherit;cursor:pointer}
   <p class="note" style="margin-top:14px">※パソコンによっては国旗が文字（JPなど）で表示されます。</p>
 </section>
 <section id="play" class="hide">
+  <button class="quit" id="quit">← やめてもどる</button>
   <div class="top"><span id="mname"></span><span id="prog"></span></div>
   <div class="bar"><i id="bar"></i></div>
   <div class="card">
@@ -336,7 +338,7 @@ function finish(){
   show("result");
 }
 $("again").onclick=function(){start(cur)};
-$("back").onclick=home;
+$("back").onclick=home;$("quit").onclick=home;
 home();
 </script>
 </body>
